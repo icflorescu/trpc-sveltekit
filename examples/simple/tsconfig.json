@@ -1,5 +1,13 @@
 {
   "extends": "$app/tsconfig",
-  "compilerOptions": { "strict": true },
-  "include": ["src", "*"]
+  "compilerOptions": {
+    "strict": true
+  },
+  "include": ["src", "*"],
+  "contentMappers": [
+    {
+      "package": "@sveltejs/ts-content-mapper",
+      "include": ["src/**/*"]
+    }
+  ]
 }

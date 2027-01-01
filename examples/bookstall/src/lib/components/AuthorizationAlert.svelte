@@ -18,8 +18,10 @@
         role="button"
         class="primary"
         onclick={onclose}
-        href={`/login?returnTo=${page.url.pathname}`}>Login</a
+        href={`/login?returnTo=${page.url.pathname}`}
       >
+        Login
+      </a>
     </footer>
   </article>
 </dialog>

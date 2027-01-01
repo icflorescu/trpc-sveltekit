@@ -18,7 +18,13 @@
 
 <h6>Loading data with<br /><code>@tanstack/svelte-query</code></h6>
 
-<a href="#refresh" role="button" class="secondary" aria-busy={greeting.isFetching} onclick={refresh}
-  >Refresh</a
+<a
+  href="#refresh"
+  role="button"
+  class="secondary"
+  aria-busy={greeting.isFetching}
+  onclick={refresh}
 >
+  Refresh
+</a>
 <p>{greeting.data}</p>

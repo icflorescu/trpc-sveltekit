@@ -32,8 +32,10 @@
     I'm a keen advocate of open-source and <a
       href="https://medium.com/@icflorescu/open-source-capitalism-and-democracy-c71f025b6eba"
       target="_blank"
-      rel="noreferrer">I believe in its power to make our world a better place</a
-    >.
+      rel="noreferrer"
+    >
+      I believe in its power to make our world a better place
+    </a>.
   </li>
 </ul>
 
@@ -85,25 +87,29 @@
 <p>
   If you find this project useful, it would help a lot if you could 🙏<a
     href={REPO_URL}
-    target="_blank">star the repository</a
-  >, 💕<a
+    target="_blank"
+  >
+    star the repository
+  </a>, 💕<a
     href="https://twitter.com/share?text=Use%20tRPC%20in%20your%20SvelteKit%20applications&url=https%3A%2F%2Fgithub.com%2Ficflorescu%2Ftrpc-sveltekit&hashtags=trpc%2Csveltekit%2Csvelte%2Ctypescript&via=icflorescu"
     target="_blank"
-    rel="noreferrer">spread the word</a
-  >, 👍<a href="https://www.linkedin.com/in/icflorescu" target="_blank" rel="noreferrer"
-    >endorse me on LinkedIn</a
-  >, 💗<a href="https://github.com/sponsors/icflorescu" target="_blank" rel="noreferrer"
-    >sponsor this project</a
-  >, or — better yet — <a href={resolve('/hire-the-author')}>hire my services</a>.
+    rel="noreferrer"
+  >
+    spread the word
+  </a>, 👍<a href="https://www.linkedin.com/in/icflorescu" target="_blank" rel="noreferrer">
+    endorse me on LinkedIn
+  </a>, 💗<a href="https://github.com/sponsors/icflorescu" target="_blank" rel="noreferrer">
+    sponsor this project
+  </a>, or — better yet — <a href={resolve('/hire-the-author')}>hire my services</a>.
 </p>
 
 <h3>Sponsoring the project</h3>
 
 <p>
   Writing and maintaining open-source code requires a lot of time, effort and energy. Your
-  sponsorship 💗<a href="https://github.com/sponsors/icflorescu" target="_blank" rel="noreferrer"
-    >would help a lot</a
-  >!
+  sponsorship 💗<a href="https://github.com/sponsors/icflorescu" target="_blank" rel="noreferrer">
+    would help a lot
+  </a>!
 </p>
 
 <h3>Why do repository stars matter</h3>

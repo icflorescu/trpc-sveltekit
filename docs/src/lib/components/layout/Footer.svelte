@@ -10,16 +10,18 @@
     />
   </a>
   <div class="authors">
-    Built by <a class="text-link" href={AUTHOR_URL} target="_blank" rel="noreferrer"
-      >Ionut-Cristian Florescu</a
-    >
+    Built by <a class="text-link" href={AUTHOR_URL} target="_blank" rel="noreferrer">
+      Ionut-Cristian Florescu
+    </a>
     and
     <a
       class="text-link"
       href="{REPO_URL}/graphs/contributors?all=1"
       target="_blank"
-      rel="noreferrer">these awesome people</a
-    >.
+      rel="noreferrer"
+    >
+      these awesome people
+    </a>.
   </div>
   <div class="repo-metrics">
     <a class="image-link" href={REPO_URL} target="_blank">

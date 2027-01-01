@@ -18,8 +18,10 @@
   Let's assume you have a username/password-based login page that <a
     href="https://svelte.dev/docs/kit/form-actions"
     target="_blank"
-    rel="noreferrer">POSTs</a
-  > to the following action:
+    rel="noreferrer"
+  >
+    POSTs
+  </a> to the following action:
 </p>
 
 <Highlight {...data.codeBlocks['bookstall/src/routes/login/+page.server.ts']} />

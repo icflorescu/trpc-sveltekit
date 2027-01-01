@@ -3,6 +3,11 @@
 The following is a list of notable changes to tRPC-SvelteKit, starting with v4.  
 For older versions, see the [commit history](https://github.com/icflorescu/trpc-sveltekit/commits/main/).
 
+## 4.1.1 (2027-01-01)
+
+- Refresh development and example dependencies (TypeScript 7.1, SvelteKit 3.7, Svelte 5.64, Vite 8.4, tRPC 11.37, and others)
+- Docs: update code highlighting for `svelte-highlight` v8
+
 ## 4.1.0 (2026-11-14)
 
 - Add `createTRPCQueryOptions`, to use tRPC procedures with TanStack Svelte Query (v6): typed query and mutation options (`queryOptions`, `mutationOptions`) and query keys (`queryKey`, `pathKey`) for invalidation, in the format of tRPC's own TanStack Query integration, with no dependency on any TanStack Query package. See the [Svelte Query section](https://icflorescu.github.io/trpc-sveltekit/using-with-svelte-query) of the docs and the new Svelte Query page in the `simple` example

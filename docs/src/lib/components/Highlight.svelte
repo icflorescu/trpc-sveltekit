@@ -1,14 +1,15 @@
 <script lang="ts">
   import IconClipboard from '#lib/icons/IconClipboard.svelte';
   import { onDestroy } from 'svelte';
-  import { Highlight, HighlightSvelte } from 'svelte-highlight';
+  import { Highlight } from 'svelte-highlight';
   import markdown from 'svelte-highlight/languages/markdown';
   import plaintext from 'svelte-highlight/languages/plaintext';
   import shell from 'svelte-highlight/languages/shell';
+  import svelte from 'svelte-highlight/languages/svelte';
   import typescript from 'svelte-highlight/languages/typescript';
   import { fly } from 'svelte/transition';
 
-  const LANGUAGES = { shell, typescript, plaintext, markdown };
+  const LANGUAGES = { shell, typescript, plaintext, markdown, svelte };
 
   type Language = keyof typeof LANGUAGES;
   type Tab = { code: string; title: string; language?: Language };
@@ -59,11 +60,7 @@
   {/if}
   <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
   <div class="copy" onclick={copy}><IconClipboard /></div>
-  {#if currentContent.language}
-    <Highlight language={LANGUAGES[currentContent.language]} code={currentContent.code} />
-  {:else}
-    <HighlightSvelte code={currentContent.code} />
-  {/if}
+  <Highlight language={LANGUAGES[currentContent.language ?? 'svelte']} code={currentContent.code} />
 </div>
 
 <style lang="scss">

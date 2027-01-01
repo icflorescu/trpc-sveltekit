@@ -12,21 +12,22 @@
   },
   "devDependencies": {
     "@picocss/pico": "^2.1.1",
-    "@sveltejs/adapter-node": "^6.0.1",
-    "@sveltejs/kit": "^3.1.1",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@types/node": "^24.10.1",
-    "svelte": "^5.57.3",
-    "svelte-check": "^4.7.8",
-    "typescript": "~6.0.3",
-    "vite": "^8.3.0"
+    "@sveltejs/adapter-node": "^6.0.9",
+    "@sveltejs/kit": "^3.7.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.64.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6"
   },
   "type": "module",
   "dependencies": {
-    "@trpc/client": "^11.25.2",
-    "@trpc/server": "^11.25.2",
+    "@trpc/client": "^11.37.2",
+    "@trpc/server": "^11.37.2",
     "trpc-sveltekit": "workspace:*",
-    "ws": "^8.22.0"
+    "ws": "^8.23.4"
   },
   "imports": {
     "#lib": "./src/lib",

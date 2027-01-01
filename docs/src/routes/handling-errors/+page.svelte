@@ -19,8 +19,10 @@
   Please refer to the <a
     href="https://trpc.io/docs/server/error-handling"
     target="_blank"
-    rel="noreferrer">error handling page</a
-  > in the tRPC documentation for more information.
+    rel="noreferrer"
+  >
+    error handling page
+  </a> in the tRPC documentation for more information.
 </p>
 
 <p>

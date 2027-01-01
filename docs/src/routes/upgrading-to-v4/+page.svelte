@@ -13,9 +13,9 @@
 <ul>
   <li>
     Upgrade <code>@trpc/server</code> and <code>@trpc/client</code> to v11 and follow the
-    <a href="https://trpc.io/docs/migrate-from-v10-to-v11" target="_blank" rel="noreferrer"
-      >tRPC v11 migration guide</a
-    >.
+    <a href="https://trpc.io/docs/migrate-from-v10-to-v11" target="_blank" rel="noreferrer">
+      tRPC v11 migration guide
+    </a>.
   </li>
   <li>
     <code>createTRPCClient</code> still accepts a <code>transformer</code>, and forwards it to its

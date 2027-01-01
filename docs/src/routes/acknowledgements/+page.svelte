@@ -7,9 +7,9 @@
 <h3>Alex / KATT and tRPC</h3>
 
 <div class="intro">
-  <a class="avatar" href="https://github.com/KATT" target="_blank" rel="noreferrer"
-    ><img src="https://github.com/KATT.png" alt="Alex / KATT" /></a
-  >
+  <a class="avatar" href="https://github.com/KATT" target="_blank" rel="noreferrer">
+    <img src="https://github.com/KATT.png" alt="Alex / KATT" />
+  </a>
   <div>
     <p>
       tRPC-SvelteKit is built on the shoulders of
@@ -39,14 +39,14 @@
 
 <p>
   I'm proud that tRPC-SvelteKit is part of the tRPC ecosystem: it's listed among the
-  <a href="https://trpc.io/docs/community/awesome-trpc" target="_blank" rel="noreferrer"
-    >community projects</a
-  >
+  <a href="https://trpc.io/docs/community/awesome-trpc" target="_blank" rel="noreferrer">
+    community projects
+  </a>
   in the tRPC documentation, and the
-  <a href="https://trpc.io/blog/announcing-trpc-10" target="_blank" rel="noreferrer"
-    >tRPC v10 announcement</a
-  > linked to it as the community adapter for Svelte, next to the ones for Solid and Vue. Thank you, Alex,
-  and thanks to everyone on the tRPC team and its community!
+  <a href="https://trpc.io/blog/announcing-trpc-10" target="_blank" rel="noreferrer">
+    tRPC v10 announcement
+  </a> linked to it as the community adapter for Svelte, next to the ones for Solid and Vue. Thank you,
+  Alex, and thanks to everyone on the tRPC team and its community!
 </p>
 
 <h3>Contributors</h3>

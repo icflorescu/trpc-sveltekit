@@ -12,10 +12,10 @@
 
 <p>
   By default, <code>createTRPCClient</code> uses an
-  <a href="https://trpc.io/docs/client/links/httpBatchLink" target="_blank" rel="noreferrer"
-    ><code>httpBatchLink</code></a
-  >, and passes any of its options through. For instance, you can set custom HTTP headers (such as
-  an <code>Authorization</code> header), or limit the URL length of batched requests:
+  <a href="https://trpc.io/docs/client/links/httpBatchLink" target="_blank" rel="noreferrer">
+    <code>httpBatchLink</code>
+  </a>, and passes any of its options through. For instance, you can set custom HTTP headers (such
+  as an <code>Authorization</code> header), or limit the URL length of batched requests:
 </p>
 
 <Highlight
@@ -29,9 +29,9 @@
   If you need full control, pass your own
   <a href="https://trpc.io/docs/client/links" target="_blank" rel="noreferrer">links</a>
   instead. For example, to stream responses with <code>httpBatchStreamLink</code> and use
-  <a href="https://trpc.io/docs/server/subscriptions" target="_blank" rel="noreferrer"
-    >subscriptions over server-sent events</a
-  >, which work with every SvelteKit adapter:
+  <a href="https://trpc.io/docs/server/subscriptions" target="_blank" rel="noreferrer">
+    subscriptions over server-sent events
+  </a>, which work with every SvelteKit adapter:
 </p>
 
 <Highlight
@@ -68,9 +68,9 @@
   The <code>createTRPCClient</code> method optionally accepts a <code>transformer</code> option,
   which it passes to its link (in tRPC v11, transformers are set on links rather than on the
   client). Please refer to
-  <a href="https://trpc.io/docs/server/data-transformers" target="_blank" rel="noreferrer"
-    >this section in the tRPC.io documentation</a
-  >
+  <a href="https://trpc.io/docs/server/data-transformers" target="_blank" rel="noreferrer">
+    this section in the tRPC.io documentation
+  </a>
   for more information, and keep in mind that you'll have to use the same <code>transformer</code> when
   you're defining the router and when you're creating the client.
 </p>
@@ -78,14 +78,16 @@
   If you're looking for a convenient transformer based on <a
     href="https://github.com/blitz-js/superjson"
     target="_blank"
-    rel="noreferrer">superjson</a
+    rel="noreferrer"
   >
+    superjson
+  </a>
   with
   <a href="https://mikemcl.github.io/decimal.js/" target="_blank" rel="noreferrer">Decimal.js</a>
   support, consider using the
-  <a href="https://github.com/icflorescu/trpc-transformer" target="_blank" rel="noreferrer"
-    >trpc-transformer</a
-  >
+  <a href="https://github.com/icflorescu/trpc-transformer" target="_blank" rel="noreferrer">
+    trpc-transformer
+  </a>
   package. Keep in mind that you'll have to install the <code>superjson</code> and
   <code>decimal.js</code> peer dependencies as well.
 </p>
@@ -95,12 +97,14 @@
   Your server responses must <a
     href="https://vercel.com/docs/concepts/functions/serverless-functions/edge-caching"
     target="_blank"
-    rel="noreferrer">satisfy some criteria</a
+    rel="noreferrer"
   >
+    satisfy some criteria
+  </a>
   in order for them to be cached (i.e. by Vercel's Edge Network). Please refer to
-  <a href="https://trpc.io/docs/server/caching" target="_blank" rel="noreferrer"
-    >this section of the tRPC.io documentation</a
-  > for more information.
+  <a href="https://trpc.io/docs/server/caching" target="_blank" rel="noreferrer">
+    this section of the tRPC.io documentation
+  </a> for more information.
 </p>
 <p>
   The <code>createTRPCHandle</code> method accepts all the options of tRPC's HTTP handlers,
@@ -115,9 +119,9 @@
   router. The <code>@trpc/server</code> package exports two helper types to assist with inferring
   these types from your router, namely <code>inferRouterInputs</code> and
   <code>inferRouterOutputs</code>. Please refer to
-  <a href="https://trpc.io/docs/client/vanilla/infer-types" target="_blank" rel="noreferrer"
-    >this section of the tRPC.io documentation</a
-  >
+  <a href="https://trpc.io/docs/client/vanilla/infer-types" target="_blank" rel="noreferrer">
+    this section of the tRPC.io documentation
+  </a>
   for more information.
 </p>
 

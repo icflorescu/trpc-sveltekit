@@ -10,10 +10,10 @@
 <h2>Experimental WebSocket support</h2>
 
 <p>
-  SvelteKit <a href="https://github.com/sveltejs/kit/issues/1491" target="_blank" rel="noreferrer"
-    >doesn't offer WebSockets support</a
-  >, but if you're using <code>@sveltejs/adapter-node</code>, <code>tRPC-SvelteKit</code> can spin
-  up an experimental WebSocket server to process tRPC procedure calls (support courtesy of
+  SvelteKit <a href="https://github.com/sveltejs/kit/issues/1491" target="_blank" rel="noreferrer">
+    doesn't offer WebSockets support
+  </a>, but if you're using <code>@sveltejs/adapter-node</code>, <code>tRPC-SvelteKit</code> can
+  spin up an experimental WebSocket server to process tRPC procedure calls (support courtesy of
   <a href="https://github.com/SrZorro" target="_blank" rel="noreferrer">SrZorro</a>).
 </p>
 
@@ -29,14 +29,16 @@
     Works with <a
       href="https://www.npmjs.com/package/@sveltejs/adapter-node"
       target="_blank"
-      rel="noreferrer">@sveltejs/adapter-node</a
-    > exclusively.
+      rel="noreferrer"
+    >
+      @sveltejs/adapter-node
+    </a> exclusively.
   </li>
   <li>
     All tRPC procedures are handled by the WebSocket server, unless you build your own client with a
-    <a href="https://trpc.io/docs/client/links/splitLink" target="_blank" rel="noreferrer"
-      ><code>splitLink</code></a
-    >.
+    <a href="https://trpc.io/docs/client/links/splitLink" target="_blank" rel="noreferrer">
+      <code>splitLink</code>
+    </a>.
   </li>
   <li>No WebSocket server is created when building or prerendering.</li>
 </ul>
@@ -155,7 +157,7 @@
 
 <p>
   See the complete
-  <a href="{REPO_URL}/tree/main/examples/websocket" target="_blank" rel="noreferrer"
-    >websocket example</a
-  > in the repository.
+  <a href="{REPO_URL}/tree/main/examples/websocket" target="_blank" rel="noreferrer">
+    websocket example
+  </a> in the repository.
 </p>

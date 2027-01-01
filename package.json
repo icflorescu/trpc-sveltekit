@@ -10,7 +10,7 @@
   "license": "ISC",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=22.17"
   },
@@ -25,10 +25,10 @@
     "format": "prettier --write . && oxlint --fix"
   },
   "devDependencies": {
-    "oxlint": "^1.90.0",
-    "prettier": "^3.9.10",
-    "prettier-plugin-svelte": "^4.1.1",
-    "svelte": "^5.57.3",
-    "typescript": "~6.0.3"
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-svelte": "^4.2.0",
+    "svelte": "^5.64.0",
+    "typescript": "~7.1.2"
   }
 }

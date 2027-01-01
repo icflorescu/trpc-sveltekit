@@ -8,9 +8,9 @@
 <h3>Hi there!</h3>
 
 <div class="intro">
-  <a class="author" href={AUTHOR_URL} target="_blank" rel="noreferrer"
-    ><img src="https://avatars.githubusercontent.com/u/581999" alt="@icflorescu" /></a
-  >
+  <a class="author" href={AUTHOR_URL} target="_blank" rel="noreferrer">
+    <img src="https://avatars.githubusercontent.com/u/581999" alt="@icflorescu" />
+  </a>
   <div>
     <p>
       I'm Ionut-Cristian Florescu, a hands-on fractional CTO, product builder and open-source author
@@ -22,13 +22,13 @@
 
     <p>
       tRPC-SvelteKit is one of my dearest open-source projects. I'm also the author of
-      <a href="https://icflorescu.github.io/mantine-datatable/" target="_blank" rel="noreferrer"
-        >Mantine DataTable</a
-      >
+      <a href="https://icflorescu.github.io/mantine-datatable/" target="_blank" rel="noreferrer">
+        Mantine DataTable
+      </a>
       (600k+ npm downloads a month, used by companies such as Microsoft and Namecheap) and
-      <a href="https://icflorescu.github.io/mantine-contextmenu/" target="_blank" rel="noreferrer"
-        >Mantine ContextMenu</a
-      >, and a contributor to tRPC and Mantine.
+      <a href="https://icflorescu.github.io/mantine-contextmenu/" target="_blank" rel="noreferrer">
+        Mantine ContextMenu
+      </a>, and a contributor to tRPC and Mantine.
     </p>
   </div>
 </div>
@@ -55,10 +55,9 @@
     </ul>
     <p>
       Are you a Romanian freelancer?
-      <strong
-        ><a href="https://swapp.ro/inregistrare" target="_blank" rel="noreferrer">Give it a try</a
-        ></strong
-      >!
+      <strong>
+        <a href="https://swapp.ro/inregistrare" target="_blank" rel="noreferrer">Give it a try</a>
+      </strong>!
     </p>
   </div>
   <a class="swapp-screenshot" href="https://swapp.ro" target="_blank" rel="noreferrer">
@@ -85,27 +84,29 @@
 <p>
   You can learn more about what I do on my
   <a href={AUTHOR_URL} target="_blank" rel="noreferrer">GitHub profile</a>
-  <a href={AUTHOR_URL} target="_blank" rel="noreferrer"
-    ><img
+  <a href={AUTHOR_URL} target="_blank" rel="noreferrer">
+    <img
       class="badge"
       src="https://img.shields.io/github/stars/icflorescu?style=flat&color={BADGE_COLOR_CODE}"
       alt="GitHub stars"
-    /></a
-  >
-  <a href={AUTHOR_URL} target="_blank" rel="noreferrer"
-    ><img
+    />
+  </a>
+  <a href={AUTHOR_URL} target="_blank" rel="noreferrer">
+    <img
       class="badge"
       src="https://img.shields.io/github/followers/icflorescu?style=flat&color={BADGE_COLOR_CODE}"
       alt="GitHub followers"
-    /></a
-  >, on
+    />
+  </a>, on
   <a href="https://www.linkedin.com/in/icflorescu" target="_blank" rel="noreferrer">LinkedIn</a>, or
   in my
   <a
     href="https://github.com/icflorescu/icflorescu/blob/main/ionut-cristian-florescu--resume.pdf"
     target="_blank"
-    rel="noreferrer">résumé</a
-  >.
+    rel="noreferrer"
+  >
+    résumé
+  </a>.
 </p>
 
 <h3>Get in touch</h3>

@@ -15,20 +15,21 @@
   },
   "devDependencies": {
     "@picocss/pico": "^2.1.1",
-    "@sveltejs/adapter-auto": "^8.0.0",
-    "@sveltejs/kit": "^3.1.1",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "sass": "^1.108.1",
-    "svelte": "^5.57.3",
-    "svelte-check": "^4.7.8",
-    "typescript": "~6.0.3",
-    "vite": "^8.3.0"
+    "@sveltejs/adapter-auto": "^10.0.0",
+    "@sveltejs/kit": "^3.7.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "sass": "^2.3.0",
+    "svelte": "^5.64.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6"
   },
   "type": "module",
   "dependencies": {
-    "@tanstack/svelte-query": "^6.4.1",
-    "@trpc/client": "^11.25.2",
-    "@trpc/server": "^11.25.2",
+    "@tanstack/svelte-query": "^6.4.15",
+    "@trpc/client": "^11.37.2",
+    "@trpc/server": "^11.37.2",
     "trpc-sveltekit": "workspace:*"
   },
   "imports": {

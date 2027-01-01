@@ -72,8 +72,10 @@
               style:width={column.grow ? '100%' : undefined}
               class:nowrap={column.nowrap}
               class:align-center={column.align === 'center'}
-              class:align-right={column.align === 'right'}>{column.title}</th
+              class:align-right={column.align === 'right'}
             >
+              {column.title}
+            </th>
           {/each}
           <th scope="col" class="align-right nowrap">Last updated</th>
           <th scope="col" class="align-right row-actions-header" title="Row actions">

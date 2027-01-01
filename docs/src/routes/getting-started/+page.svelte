@@ -56,8 +56,10 @@
   If you have your own logic to place in the server hook, have a look at the <a
     href="https://svelte.dev/docs/kit/@sveltejs-kit-hooks#sequence"
     target="_blank"
-    rel="noreferrer">sequence</a
-  > helper function in the SvelteKit docs.
+    rel="noreferrer"
+  >
+    sequence
+  </a> helper function in the SvelteKit docs.
 </p>
 
 <h3>
@@ -85,8 +87,10 @@
   <a
     href="https://tanstack.com/query/latest/docs/framework/svelte/overview"
     target="_blank"
-    rel="noreferrer">TanStack Svelte Query</a
+    rel="noreferrer"
   >
+    TanStack Svelte Query
+  </a>
   options and query keys: see
   <a href={resolve('/using-with-svelte-query')}>Using with Svelte Query</a>.
 </p>

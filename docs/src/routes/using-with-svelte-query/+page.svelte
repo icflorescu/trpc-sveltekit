@@ -14,8 +14,10 @@
   <a
     href="https://tanstack.com/query/latest/docs/framework/svelte/overview"
     target="_blank"
-    rel="noreferrer">TanStack Svelte Query</a
-  >. Its <code>createTRPCQueryOptions</code> function turns your tRPC client into typed query and mutation
+    rel="noreferrer"
+  >
+    TanStack Svelte Query
+  </a>. Its <code>createTRPCQueryOptions</code> function turns your tRPC client into typed query and mutation
   options, so you don't have to write query keys or query functions yourself.
 </p>
 
@@ -91,8 +93,10 @@
   <a
     href="{REPO_URL}/tree/main/examples/simple/src/routes/svelte-query"
     target="_blank"
-    rel="noreferrer">Svelte Query example</a
-  > in the repository.
+    rel="noreferrer"
+  >
+    Svelte Query example
+  </a> in the repository.
 </p>
 
 <h3>Third-party adapters for older versions</h3>
@@ -102,11 +106,13 @@
   <a
     href="https://github.com/vishalbalaji/trpc-svelte-query-adapter"
     target="_blank"
-    rel="noreferrer">tRPC Svelte Query Adapter</a
+    rel="noreferrer"
   >
+    tRPC Svelte Query Adapter
+  </a>
   only supports tRPC v10 and Svelte Query v5, so it requires <code>trpc-sveltekit</code> v3. If
   you're using SvelteKit 2 and Svelte Query v5,
-  <a href="https://github.com/ottomated/trpc-svelte-query" target="_blank" rel="noreferrer"
-    >trpc-svelte-query</a
-  > supports tRPC v11, with its own SvelteKit integration.
+  <a href="https://github.com/ottomated/trpc-svelte-query" target="_blank" rel="noreferrer">
+    trpc-svelte-query
+  </a> supports tRPC v11, with its own SvelteKit integration.
 </p>
